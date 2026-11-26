@@ -123,9 +123,9 @@ L'_unione della catena_ è la struttura \(M\) dove
 ** Teorema di Löwenheim-Skolem all'ingiù
 
 #+BEGIN_thm
-Sia \(N\) una \(\mathcal{L}\)-struttura con \(|N|\ge |\mathcal{L}|+\omega\), e sia \(A \subseteq N\).
+Sia \(N\) una \(\mathcal{L}\)-struttura con \(|N|\ge |\mathcal{L}|\), e sia \(A \subseteq N\).
 
-Allora per ogni \(\lambda\) tale che \(|A|+|\mathcal{L}|+\omega\le \lambda \le |N|\) esiste \(M\preceq N\) tale che
+Allora per ogni \(\lambda\) tale che \(|A|+|\mathcal{L}|\le \lambda \le |N|\) esiste \(M\preceq N\) tale che
 a. \(A \subseteq M\);
 b. \(|M|=\lambda\).
 #+END_thm
@@ -502,7 +502,7 @@ Sia \(f:\operatorname{dom}(f) \subseteq M\to N\) elementare. Allora:
 #+END_prop
 
 #+BEGIN_thm
-Sia \(N\) tale che \(\card{\mathcal{L}}+\omega\le\lambda\le\card{N}\). Sono fatti equivalenti:
+Sia \(N\) tale che \(\card{\mathcal{L}}\le\lambda\le\card{N}\). Sono fatti equivalenti:
 1. \(N\) è \(\lambda\)-satura;
 2. se \(f:M\partialto N\) è mappa elementare con \(\card{f}< \lambda\) e \(b \in M\), allora esiste \(\hat{f}\supseteq f\) elementare tale che \(b \in \operatorname{dom}(\hat{f})\);
 3. se \(A \subseteq N\) è tale che \(\card{A}<\lambda\) e \(p(z) \subseteq \mathcal{L}(A)\) con \(\card{z}\le\lambda\) è finitamente soddisfacibile in \(N\), allora \(p(z)\) è soddisfacibile in \(N\).
@@ -512,7 +512,7 @@ Sia \(N\) tale che \(\card{\mathcal{L}}+\omega\le\lambda\le\card{N}\). Sono fatt
 
 \(p(x,a)\) è soddisfacibile in \(M\), e dunque (per la proposizione precedente) \(p\big(x,f(a)\big)\) è finitamente soddisfacibile in \(N\). Poiché \(\card{f(a)}<\lambda\) e \(N\) è \(\lambda\)-satura, \(p\big(x,f(a)\big)\) è realizzato in \(N\). Sia \(d\) tale che \(N,d\vDash p\big(x,f(a)\big)\). Allora \(\hat{f}=f\cup\set{(b,d)}\) è la mappa cercata.
 
-Le altre implicazioni sono omesse.
+# capitolo da ultimare
 #+end_proof
 
 
@@ -815,7 +815,7 @@ Dalla proposizione precedente, \(\varphi(x)\) è equivalente a \(\psi(x)\) senza
 
 (\(3.\Rightarrow 2.\)) (traccia): Se \(p_{0}\subseteq p\), \(\card{p_{0}}<\omega\), estendiamo \(p_{0}\) ad \(\alpha \in \operatorname{Aut}(\mathcal{U})\) per back-and-forth. Allora \(p_{0}\) è elementare e quindi, poiché ogni restrizione finita di \(p\) è elementare, anche \(p\) è elementare.
 
-Le implicazioni che coinvolgono 4. sono omesse.
+# capitolo da ultimare
 #+END_proof
 
 ** Insiemi definibili e algebrici
@@ -1025,7 +1025,7 @@ Quindi:
 
 Per q.e., \(\mathrm{ACF}_{p}\) e \(\mathrm{ACF}_{0}\) sono fortemente minimali.
 #+end_esempio
-FINIRE CON LE SLIDES
+# capitolo da ultimare
 
 #+BEGIN_lem
 (Lemma dello scambio). Siano \(B \subseteq \mathcal{U}\), \(a,b \in \mathcal{U}\setminus\operatorname{acl}(B)\). Allora
@@ -1143,15 +1143,15 @@ Sia \(c \in M\). Poiché \(M=\operatorname{acl}(A)\), esiste una formula algebri
 Simmetricamente (applicando lo stesso argomento a \(f^{-1}\), poiché \(B\subseteq\operatorname{rng}(f)\) e \(N=\operatorname{acl}(B)\)) si ottiene \(\operatorname{rng}(f)=N\). Dunque \(f:M\to N\) è un isomorfismo.
 #+END_proof
 
-Se \(T\) è fortemente minimale e \(\lambda>\card{\mathcal{L}}+\omega\), allora \(T\) è \(\lambda\)-categorica.
+Se \(T\) è fortemente minimale e \(\lambda>\card{\mathcal{L}}\), allora \(T\) è \(\lambda\)-categorica.
 
-Infatti: per \(A \subseteq \mathcal{U}\), si ha \(\card{\operatorname{acl}(A)}\le\card{\mathcal{L}(A)}+\omega\) poiché
-- ci sono al più \(\card{\mathcal{L}(A)}+\omega\) formule in \(\mathcal{L}(A)\);
+Infatti: per \(A \subseteq \mathcal{U}\), si ha \(\card{\operatorname{acl}(A)}\le\card{\mathcal{L}(A)}\) poiché
+- ci sono al più \(\card{\mathcal{L}(A)}\) formule in \(\mathcal{L}(A)\);
 - ogni formula algebrica \(\varphi(x) \in \mathcal{L}(A)\) ha un numero finito di soluzioni.
 
-Se \(\card{M}=\lambda>\card{\mathcal{L}}+\omega\) e \(A\) è una base di \(M\), allora \(\lambda=\card{\operatorname{acl}(A)}\le\card{\mathcal{L}}+\card{A}+\omega\), e dunque \(\card{A}=\lambda\). Ma due modelli della stessa dimensione sono isomorfi.
+Se \(\card{M}=\lambda>\card{\mathcal{L}}\) e \(A\) è una base di \(M\), allora \(\lambda=\card{\operatorname{acl}(A)}\le\card{\mathcal{L}}+\card{A}\), e dunque \(\card{A}=\lambda\). Ma due modelli della stessa dimensione sono isomorfi.
 
-Morale: i modelli di una teoria fortemente minimale sono determinati a meno di isomorfismi dalla loro dimensione, dunque dalla loro cardinalità, se questa è strettamente maggiore di \(\card{\mathcal{L}}+\omega\).
+Morale: i modelli di una teoria fortemente minimale sono determinati a meno di isomorfismi dalla loro dimensione, dunque dalla loro cardinalità, se questa è strettamente maggiore di \(\card{\mathcal{L}}\).
 
 #+BEGIN_thm
 Sia \(N\) un modello, \(\card{N}\ge \card{\mathcal{L}}\). Sono fatti equivalenti:
