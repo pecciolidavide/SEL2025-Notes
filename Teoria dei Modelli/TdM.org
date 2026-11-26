@@ -512,7 +512,7 @@ Sia \(N\) tale che \(\card{\mathcal{L}}\le\lambda\le\card{N}\). Sono fatti equiv
 
 \(p(x,a)\) è soddisfacibile in \(M\), e dunque (per la proposizione precedente) \(p\big(x,f(a)\big)\) è finitamente soddisfacibile in \(N\). Poiché \(\card{f(a)}<\lambda\) e \(N\) è \(\lambda\)-satura, \(p\big(x,f(a)\big)\) è realizzato in \(N\). Sia \(d\) tale che \(N,d\vDash p\big(x,f(a)\big)\). Allora \(\hat{f}=f\cup\set{(b,d)}\) è la mappa cercata.
 
-# capitolo da ultimare
+*[Capitolo da ultimare.]*
 #+end_proof
 
 
@@ -815,7 +815,7 @@ Dalla proposizione precedente, \(\varphi(x)\) è equivalente a \(\psi(x)\) senza
 
 (\(3.\Rightarrow 2.\)) (traccia): Se \(p_{0}\subseteq p\), \(\card{p_{0}}<\omega\), estendiamo \(p_{0}\) ad \(\alpha \in \operatorname{Aut}(\mathcal{U})\) per back-and-forth. Allora \(p_{0}\) è elementare e quindi, poiché ogni restrizione finita di \(p\) è elementare, anche \(p\) è elementare.
 
-# capitolo da ultimare
+*[Capitolo da ultimare.]*
 #+END_proof
 
 ** Insiemi definibili e algebrici
@@ -1025,7 +1025,7 @@ Quindi:
 
 Per q.e., \(\mathrm{ACF}_{p}\) e \(\mathrm{ACF}_{0}\) sono fortemente minimali.
 #+end_esempio
-# capitolo da ultimare
+*[Capitolo da ultimare.]*
 
 #+BEGIN_lem
 (Lemma dello scambio). Siano \(B \subseteq \mathcal{U}\), \(a,b \in \mathcal{U}\setminus\operatorname{acl}(B)\). Allora
